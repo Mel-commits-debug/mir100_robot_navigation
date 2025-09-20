@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://ros.org/wiki/xacro" name="mesa">
+
+  <!-- Link de la mesa -->
+  <link name="mesa_link">
+    <visual>
+      <geometry>
+        <!-- STL con escala (ajusta si la ves muy grande/pequeña) -->
+        <mesh filename="package://mir_description/meshes/visual/mesabrazo3.stl"/>
+      </geometry>
+      <material name="grey">
+        <color rgba="0.5 2 1 1"/>
+      </material>
+    </visual>
+
+    <collision>
+      <geometry>
+        <mesh filename="package://mir_description/meshes/collision/hitbox.stl"/>
+      </geometry>
+    </collision>
+
+    <inertial>
+      <mass value="5.0"/> <!-- ajusta según el peso de la mesa -->
+      <origin xyz="0 0 0" rpy="0 0 0"/>
+      <inertia ixx="1.0" ixy="0.0" ixz="0.0"
+               iyy="1.0" iyz="0.0"
+               izz="1.0"/>
+    </inertial>
+  </link>
+
+
+
+  
+
+
+
+</robot>
+
+
